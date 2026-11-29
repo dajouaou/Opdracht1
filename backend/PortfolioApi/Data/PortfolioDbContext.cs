@@ -10,6 +10,8 @@ public class PortfolioDbContext(DbContextOptions<PortfolioDbContext> options)
 {
     public DbSet<Project> Projects => Set<Project>();
     public DbSet<BlogPost> BlogPosts => Set<BlogPost>();
+    public DbSet<Contact> Contacts { get; set; }
+
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

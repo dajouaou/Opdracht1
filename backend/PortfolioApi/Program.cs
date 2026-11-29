@@ -77,6 +77,7 @@ builder.Services.AddAuthorization(options =>
 // Bestaande services
 builder.Services.AddScoped<IProjectService, ProjectService>();
 builder.Services.AddScoped<IBlogPostService, BlogPostService>();
+builder.Services.AddScoped<ContactService>();
 
 // CORS voor de frontend
 builder.Services.AddCors(options =>

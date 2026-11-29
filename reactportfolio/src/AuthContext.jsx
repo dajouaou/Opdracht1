@@ -7,7 +7,7 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [laden, setLaden] = useState(true);
 
-  // na een verversing aan de API vragen of we nog ingelogd zijn
+  // na een refresh aan de API vragen of we nog ingelogd zijn
   useEffect(() => {
     getMe()
       .then(setUser)
