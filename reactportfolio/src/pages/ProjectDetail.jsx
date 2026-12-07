@@ -32,7 +32,7 @@ function ProjectDetail() {
 
   return (
     <>
-      <PageHeader eyebrow="Project" titel={status === "klaar" ? project.naam : "Project"} tekst="" />
+      <PageHeader eyebrow="Project" titel={status === "klaar" ? project.titel : "Project"} tekst="" />
       <section className="projects-section">
         <div className="container">
           {status === "laden" && <p>Project wordt geladen...</p>}

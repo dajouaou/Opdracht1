@@ -31,7 +31,7 @@ function Projecten() {
   }, []);
 
   async function verwijder(project) {
-    if (!window.confirm(`Weet je zeker dat je "${project.naam}" wilt verwijderen?`)) return;
+    if (!window.confirm(`Weet je zeker dat je "${project.titel}" wilt verwijderen?`)) return;
     try {
       await verwijderProject(project.id);
       setMelding("Project is verwijderd.");
@@ -49,12 +49,12 @@ function Projecten() {
 
   const zoekterm = zoek.toLowerCase().trim();
   const gefilterd = projecten.filter((p) => {
-    const pastCategorie = categorie === "alle" || p.categorie === categorie;
-    const pastZoek =
-      p.naam.toLowerCase().includes(zoekterm) ||
-      p.beschrijving.toLowerCase().includes(zoekterm);
-    return pastCategorie && pastZoek;
-  });
+  const pastCategorie = categorie === "alle" || (p.categorie ?? "").toLowerCase() === categorie;
+  const pastZoek =
+    (p.titel ?? "").toLowerCase().includes(zoekterm) ||
+    (p.beschrijving ?? "").toLowerCase().includes(zoekterm);
+  return pastCategorie && pastZoek;
+});
 
   return (
     <>

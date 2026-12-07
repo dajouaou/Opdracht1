@@ -1,11 +1,10 @@
-// components/ProjectForm.jsx
 import { useState } from "react";
 import { maakProject, wijzigProject } from "../api/projecten";
 import { foutTekst } from "../api/client";
 
 function ProjectForm({ project, onOpgeslagen, onAnnuleer }) {
-  // project is {} bij nieuw, of een bestaand project bij wijzigen
-  const [naam, setNaam] = useState(project.naam || "");
+  // project is {} bij nieuw of een bestaand project bij wijzigen
+  const [titel, setTitel] = useState(project.titel || "");
   const [categorie, setCategorie] = useState(project.categorie || "software");
   const [beschrijving, setBeschrijving] = useState(project.beschrijving || "");
   const [fouten, setFouten] = useState({});
@@ -13,7 +12,7 @@ function ProjectForm({ project, onOpgeslagen, onAnnuleer }) {
 
   function controleer() {
     const nieuw = {};
-    if (naam.trim() === "") nieuw.naam = "Vul een naam in.";
+    if (titel.trim() === "") nieuw.titel = "Vul een titel in.";
     if (beschrijving.trim().length < 10) nieuw.beschrijving = "De beschrijving moet minimaal 10 tekens hebben.";
     setFouten(nieuw);
     return Object.keys(nieuw).length === 0;
@@ -24,7 +23,7 @@ function ProjectForm({ project, onOpgeslagen, onAnnuleer }) {
     setApiFout("");
     if (!controleer()) return;
 
-    const data = { naam, categorie, beschrijving };
+    const data = { titel, categorie, beschrijving };
 
     try {
       if (project.id) {
@@ -44,10 +43,10 @@ function ProjectForm({ project, onOpgeslagen, onAnnuleer }) {
       <h2>{project.id ? "Project wijzigen" : "Nieuw project"}</h2>
 
       <div className="form-group">
-        <label htmlFor="project-naam">Naam</label>
-        <input id="project-naam" value={naam} onChange={(e) => setNaam(e.target.value)}
-               aria-invalid={fouten.naam ? "true" : undefined} aria-describedby="project-naam-fout" />
-        <p className="error-message" id="project-naam-fout">{fouten.naam}</p>
+        <label htmlFor="project-titel">Titel</label>
+        <input id="project-titel" value={titel} onChange={(e) => setTitel(e.target.value)}
+               aria-invalid={fouten.titel ? "true" : undefined} aria-describedby="project-titel-fout" />
+        <p className="error-message" id="project-titel-fout">{fouten.titel}</p>
       </div>
 
       <div className="form-group">

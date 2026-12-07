@@ -78,7 +78,9 @@ builder.Services.AddAuthorization(options =>
 builder.Services.AddScoped<IProjectService, ProjectService>();
 builder.Services.AddScoped<IBlogPostService, BlogPostService>();
 builder.Services.AddScoped<ContactService>();
-
+// Controleer de security stamp bij elk verzoek, zodat een rolwijziging direct werkt
+builder.Services.Configure<SecurityStampValidatorOptions>(options =>
+    options.ValidationInterval = TimeSpan.Zero);
 // CORS voor de frontend
 builder.Services.AddCors(options =>
 {

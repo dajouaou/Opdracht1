@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 function ProjectCard({ project, isBeheerder, onWijzig, onVerwijder }) {
   return (
     <article className="project-card">
-      <h2><Link to={`/projecten/${project.id}`}>{project.naam}</Link></h2>
+     <h2><Link to={`/projecten/${project.id}`}>{project.titel}</Link></h2>
       <p>Categorie: {project.categorie}</p>
       <p>{project.beschrijving}</p>
 
