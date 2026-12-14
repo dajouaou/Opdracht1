@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "yWjHQZP8k2Y=",
+  "dgSpecHash": "aSbj9TAJcr4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+  "projectFilePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\doaaj\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\doaaj\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",
@@ -102,9 +102,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
-      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "libraryId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
       "targetGraphs": [
         "net10.0"
@@ -114,9 +114,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'Microsoft.Extensions.Identity.Core' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
-      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "libraryId": "Microsoft.Extensions.Identity.Core",
       "targetGraphs": [
         "net10.0"
@@ -126,9 +126,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'Microsoft.Extensions.Identity.Core' 10.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr",
-      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "libraryId": "Microsoft.Extensions.Identity.Core",
       "targetGraphs": [
         "net10.0"
@@ -138,9 +138,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'SQLitePCLRaw.lib.e_sqlite3' 2.1.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-2m69-gcr7-jv3q",
-      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "libraryId": "SQLitePCLRaw.lib.e_sqlite3",
       "targetGraphs": [
         "net10.0"
@@ -150,9 +150,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'System.Security.Cryptography.Pkcs' 9.0.4 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7",
-      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "libraryId": "System.Security.Cryptography.Pkcs",
       "targetGraphs": [
         "net10.0"
@@ -162,9 +162,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'System.Security.Cryptography.Pkcs' 9.0.4 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx",
-      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
       "libraryId": "System.Security.Cryptography.Pkcs",
       "targetGraphs": [
         "net10.0"

@@ -5,6 +5,7 @@ using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using PortfolioApi.Data;
+using Microsoft.AspNetCore.Mvc.Testing.Handlers;
 
 namespace PortfolioApi.Tests;
 
@@ -48,13 +49,10 @@ public class CustomWebApplicationFactory : WebApplicationFactory<Program>
     // een client die cookies onthoudt (nodig voor inloggen).
     public HttpClient MaakClient()
     {
-        return CreateClient(new WebApplicationFactoryClientOptions
-        {
-            AllowAutoRedirect = false,
-            HandleCookies = true,
-            BaseAddress = new Uri("https://localhost")
-        });
-    }
+    return CreateDefaultClient(
+        new Uri("https://localhost"),
+        new CsrfHandler(),
+        new CookieContainerHandler());}
 
     // maakt een gebruiker aan met een rol, before het inloggen.
     // nodig voor Editor en Admin, want registratie geeft alleen Gast.

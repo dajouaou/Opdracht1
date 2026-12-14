@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj": {}
+    "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj": {
+    "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+        "projectUniqueName": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
         "projectName": "PortfolioApi.Tests",
-        "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
+        "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
         "packagesPath": "C:\\Users\\doaaj\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\obj\\",
+        "outputPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
