@@ -1,5 +1,7 @@
+import { csrfFetch } from "./csrf";
+
 export async function request(url, options = {}) {
-  const response = await fetch(url, {
+  const response = await csrfFetch(url, {
     credentials: "same-origin",
     headers: { "Content-Type": "application/json" },
     ...options,

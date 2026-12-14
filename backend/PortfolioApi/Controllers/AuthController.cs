@@ -3,6 +3,7 @@ using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 using PortfolioApi.DTOs;
+using Microsoft.AspNetCore.Antiforgery;
 
 namespace PortfolioApi.Controllers;
 
@@ -87,4 +88,12 @@ public class AuthController(
                 .Select(c => c.Value)
         });
     }
+   
+    [HttpGet("csrf")]
+    [AllowAnonymous]
+     public IActionResult Csrf([FromServices] IAntiforgery antiforgery)
+     {
+     var tokens = antiforgery.GetAndStoreTokens(HttpContext);
+     return Ok(new { token = tokens.RequestToken });
+     }
 }

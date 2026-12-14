@@ -1,0 +1,49 @@
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  RG: rg-portfolio
+  ACR: portfoliodoaaj123
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - run: dotnet test backend/PortfolioApi.Tests
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: npm ci && npm run build
+        working-directory: reactportfolio
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      - run: az acr login -n $ACR
+      - run: |
+          docker build -t $ACR.azurecr.io/api:${{ github.sha }} backend/PortfolioApi
+          docker build -t $ACR.azurecr.io/web:${{ github.sha }} reactportfolio
+          docker push $ACR.azurecr.io/api:${{ github.sha }}
+          docker push $ACR.azurecr.io/web:${{ github.sha }}
+      - run: |
+          az extension add --name containerapp --upgrade
+          az containerapp update -n api -g $RG --image $ACR.azurecr.io/api:${{ github.sha }}
+          az containerapp update -n web -g $RG --image $ACR.azurecr.io/web:${{ github.sha }}

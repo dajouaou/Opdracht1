@@ -1,0 +1,31 @@
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: ${SA_PASSWORD}
+    ports:
+      - "14333:1433"
+    volumes:
+      - sqldata:/var/opt/mssql
+
+  api:
+    build: ./backend/PortfolioApi
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__PortfolioDatabase: "Server=db,1433;Database=PortfolioOpdracht3;User Id=sa;Password=${SA_PASSWORD};TrustServerCertificate=True"
+    depends_on:
+      - db
+    restart: on-failure
+
+  web:
+    build: ./reactportfolio
+    environment:
+      API_URL: http://api:8080
+    ports:
+      - "8080:80"
+    depends_on:
+      - api
+
+volumes:
+  sqldata:
