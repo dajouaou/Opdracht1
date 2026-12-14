@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "4nASZXXo8bk=",
+  "dgSpecHash": "/8vadBiqV+o=",
   "success": true,
   "projectFilePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi\\PortfolioApi.csproj",
   "expectedPackageFiles": [
@@ -68,6 +68,18 @@
     "C:\\Users\\doaaj\\.nuget\\packages\\system.windows.extensions\\9.0.0\\system.windows.extensions.9.0.0.nupkg.sha512"
   ],
   "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi\\PortfolioApi.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi\\PortfolioApi.csproj",
+      "libraryId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
     {
       "code": "NU1902",
       "level": "Warning",

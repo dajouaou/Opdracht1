@@ -4769,11 +4769,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
+      "projectUniqueName": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
       "projectName": "PortfolioApi.Tests",
-      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\PortfolioApi.Tests.csproj",
+      "projectPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\PortfolioApi.Tests.csproj",
       "packagesPath": "C:\\Users\\doaaj\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\PortfolioApi.Tests\\obj\\",
+      "outputPath": "C:\\Users\\doaaj\\Semester5\\Opdracht1\\backend\\portfolioapi.tests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4859,7 +4859,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -5138,6 +5138,36 @@
     }
   },
   "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Microsoft.AspNetCore.Identity.EntityFrameworkCore' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+      "libraryId": "Microsoft.AspNetCore.Identity.EntityFrameworkCore",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Microsoft.Extensions.Identity.Core' 10.0.0 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-47j5-f64q-w7xc",
+      "libraryId": "Microsoft.Extensions.Identity.Core",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "warningLevel": 1,
+      "message": "Package 'Microsoft.Extensions.Identity.Core' 10.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-fq9x-gv3c-8fxr",
+      "libraryId": "Microsoft.Extensions.Identity.Core",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
     {
       "code": "NU1903",
       "level": "Warning",
